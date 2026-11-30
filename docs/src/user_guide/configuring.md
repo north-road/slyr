@@ -6,7 +6,7 @@ Plugin to meet their requirements.
 To access the **SLYR** `Options`, in **QGIS** click on the top menu `Settings`
 ▶️ `Options`.
 
-![Settings Options](../images/settings_options.png)
+![Settings Options](../images/Options_2026.png)
 
 The `Options` dialog opens, scroll down on the left and click on **SLYR** to
 access the **SLYR** options.
@@ -31,6 +31,7 @@ The **SLYR Community Edition** options are a little different.
 | Convert font markers to SVG files                            | This option will perform a conversion of any font markers to QGIS SVG marker symbols. The original fonts referenced in the ArcMap documents must be available at the time of conversion in order to do this, but the resultant files will be self-contained and no longer require access to the fonts. Activating this option results in higher quality conversions at the cost of larger converted file sizes.                                                                                                                                          | Tick to activate.                        |
 | Tweak symbol conversion for better visual match              | When activated, SLYR will alter the original sizes and line thickness of symbols from ArcMap for a better visual match to how these symbols are shown in ESRI software. If deactivated, then all sizes will remain exactly as they were in the original documents.                                                                                                                                                                                                                                                                                       | Tick to activate.                        |
 | Units for symbols: points, millimeters                       | Controls whether the converted QGIS symbols should use points or millimeters for sizes, widths and offsets. **SLYR** uses points as a default in order to match the units used by ESRI software, but users may wish to change this to millimeters if they are more comfortable working in these units.                                                                                                                                                                                                                                                   | Choose either `Points` or `Millimeters`. |
+| Replace http with https for remote services | Replacing http:// with https:// for remote GIS services (such as WMS, WFS, WMTS, WCS, or XYZ tiles) in QGIS provides security, reliability, and performance improvements.  | Tick to activate
 
 ## SDE Database Conversion
 
